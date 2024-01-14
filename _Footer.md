@@ -1,0 +1,1 @@
+### Thanks for using [Modular Hud](https://modrinth.com/mod/modular-hud)
