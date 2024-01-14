@@ -3,7 +3,6 @@ Modules can be toggled on/off
 
 ## Coordinate Module
 ![coords](https://github.com/dom3/modularhud/assets/52584844/2fa840d5-8a8e-499e-9d10-263c32a219d5)
-### Enabled - Is this module on?
 
 ## Formatting
 ***
@@ -20,7 +19,6 @@ X Position - The Z position of the target
 
 ## To-do Module
 ![todo](https://github.com/dom3/modularhud/assets/52584844/c45bc9bf-04e7-4ce0-8820-1f96cfee6c83)
-###Enabled - Is this module on?
 
 ## To-do List
 ***
